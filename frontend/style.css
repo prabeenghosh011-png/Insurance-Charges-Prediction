@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 16px; background: #e8f0ee; color: #12332f;
+       font: 16px/1.5 Figtree, system-ui, sans-serif; }
+main { max-width: 620px; margin: auto; background: #fff; border-radius: 6px; overflow: hidden; }
+h1 { margin: 0; padding: 28px 28px 0; font-size: 1.9rem; font-weight: 800; line-height: 1.2; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 28px; }
+label { display: grid; gap: 4px; font-weight: 600; }
+input, select, button { font: inherit; padding: 10px; border: 1px solid #9db5b0; border-radius: 4px; width: 100%; }
+button { grid-column: 1 / -1; background: #0b6b5d; border-color: #0b6b5d; color: #fff; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .6; }
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+section { padding: 24px 28px; background: #12332f; color: #fff; border-top: 4px dashed #e8f0ee; }
+section p { margin: 0; }
+output { display: block; margin: 6px 0; font-size: 2rem; font-weight: 800; }
